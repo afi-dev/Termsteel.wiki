@@ -13,7 +13,7 @@
 
 ---
 
-# Windows (WSL2)
+### Windows (WSL2)
 
 **⚠️ Important Note** : Termsteel does not work natively on windows but can still be installed on Windows using WSL
 
