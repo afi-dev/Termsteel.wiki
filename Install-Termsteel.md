@@ -1,5 +1,4 @@
-![termsteel_banner.png](https://raw.githubusercontent.com/afi-dev/Termsteel/main/.github/assets/termsteel_banner.png)
-
+<p align="center"><img src="https://raw.githubusercontent.com/afi-dev/Termsteel/main/.github/assets/termsteel_banner.png"></p>
 
 # Install Termsteel
 
@@ -30,7 +29,7 @@
 
 1. Install a `subsystem` of your choice like `debian` or `ubuntu` to install Termsteel in the `Microsoft Store` and install it on your Windows
 
-![Install Debian WSL](https://i.imgur.com/sGe2PTk.png)
+<p align="center"><img src="https://i.imgur.com/sGe2PTk.png"></p>
 
 2. Choose a `username` and a `password` and `update & upgrade your subsystem` using
 
@@ -38,7 +37,7 @@
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get full-upgrade
 ```
 
-![Debian WSL](https://i.imgur.com/MAa1zsd.png)
+<p align="center"><img src="https://i.imgur.com/MAa1zsd.png"></p>
 
 3. Install curl using
 
@@ -51,40 +50,47 @@ apt-get install curl
 curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh | sudo bash
 ```
 
-### You should have :
+**You should have :**
 
-![Termsteel Installer](https://i.imgur.com/wFM36cX.png) 
+<p align="center"><img src="https://i.imgur.com/wFM36cX.png"></p>
 
 5. Click on `Install Termsteel` 
 
 ### If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel
 
-![Python needed](https://i.imgur.com/agKkkkW.png)
-![Python needed](https://i.imgur.com/XAJpsDj.png)
+<p align="center"><img src="https://i.imgur.com/agKkkkW.png"></p>
+<p align="center"><img src="https://i.imgur.com/XAJpsDj.png"></p>
 
 6. Select `latest version` of Termsteel or the `version you like`
 
-![Select a Termsteel version](https://i.imgur.com/ZKQOdsO.png)
+<p align="center"><img src"https://i.imgur.com/ZKQOdsO.png"></p>
 
 7. Accept `MIT License` and `EULA Agreements`
 
-![Accept MIT Licensing](https://i.imgur.com/YuG7wG9.png)
-![Accept EULA Agreements](https://i.imgur.com/kfVV32a.png)
+<p align="center"><img src="https://i.imgur.com/YuG7wG9.png"></p>
+<p align="center"><img src="https://i.imgur.com/kfVV32a.png"></p>
 
 8. Finally, wait until everything is settled 
 
-![Wait](https://i.imgur.com/EhL2eYm.png)
 
-### If you get this :
+<p align="center"><img src="https://i.imgur.com/EhL2eYm.png"></p>
 
-![Success Install](https://i.imgur.com/eXkvz1J.png)
+**If you get this :**
 
-### All Done 🥳 ! Termsteel and installed on your machine and you can now fully enjoy it 
+<p align="center"><img src="https://i.imgur.com/eXkvz1J.png"></p>
+
+```
+All Done 🥳 ! Termsteel and installed on your machine and you can now fully enjoy it
+```
+
 * To see the various possible functions of Termsteel go to [**Termsteel Usage**](github)
 
 ### On the other hand, if you get this : 
 
-![Install Failed](https://i.imgur.com/bmAguJV.png)
+<p align="center"><img src="https://i.imgur.com/bmAguJV.png"></p>
 
-### It's frustrating 😥 but if you get this error it means that something went wrong with the installation. 
+```
+It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
+``` 
+
 * Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
