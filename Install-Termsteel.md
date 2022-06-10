@@ -56,7 +56,7 @@ curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh 
 
 **5.** Click on `Install Termsteel` 
 
-** If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel **
+**If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel**
 
 <p align="center"><img src="https://i.imgur.com/agKkkkW.png"></p>
 <p align="center"><img src="https://i.imgur.com/XAJpsDj.png"></p>
