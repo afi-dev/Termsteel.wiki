@@ -17,7 +17,7 @@
 
 **⚠️ Important Note** : Termsteel does not work natively on windows but can still be installed on Windows using WSL
 
-## Requirements 
+### Requirements 
 
 - Make sure you have a machine that supports `virtualisation`
 
@@ -25,7 +25,7 @@
 
 - Make sure you have `Windows 10` versions `2004` and `later` (build 19041 and later) or `Windows 11`
 
-## List of instructions for installing termsteel
+### List of instructions for installing termsteel
 
 1. Install a `subsystem` of your choice like `debian` or `ubuntu` to install Termsteel in the `Microsoft Store` and install it on your Windows
 
