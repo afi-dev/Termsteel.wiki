@@ -17,7 +17,7 @@
 
 **⚠️ Important Note** : Termsteel does not work natively on windows but can still be installed on Windows using WSL
 
-**Requirements**
+**1. Requirements**
 
 - Make sure you have a machine that supports `virtualisation`
 
@@ -25,13 +25,13 @@
 
 - Make sure you have `Windows 10` versions `2004` and `later` (build 19041 and later) or `Windows 11`
 
-**List of instructions for installing termsteel**
+**2. List of instructions for installing termsteel**
 
-1. Install a `subsystem` of your choice like `debian` or `ubuntu` to install Termsteel in the `Microsoft Store` and install it on your Windows
+**1.** Install a `subsystem` of your choice like `debian` or `ubuntu` to install Termsteel in the `Microsoft Store` and install it on your Windows
 
 <p align="center"><img src="https://i.imgur.com/sGe2PTk.png"></p>
 
-2. Choose a `username` and a `password` and `update & upgrade your subsystem` using
+**2.** Choose a `username` and a `password` and `update & upgrade your subsystem` using
 
 ```
 sudo apt-get update && sudo apt-get upgrade && sudo apt-get full-upgrade
@@ -39,13 +39,13 @@ sudo apt-get update && sudo apt-get upgrade && sudo apt-get full-upgrade
 
 <p align="center"><img src="https://i.imgur.com/MAa1zsd.png"></p>
 
-3. Install curl using
+**3.** Install curl using
 
 ```
 apt-get install curl
 ```
 
-4. Run Termsteel installer using 
+**4.** Run Termsteel installer using 
 ```
 curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh | sudo bash
 ```
@@ -54,23 +54,23 @@ curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh 
 
 <p align="center"><img src="https://i.imgur.com/wFM36cX.png"></p>
 
-5. Click on `Install Termsteel` 
+**5.** Click on `Install Termsteel` 
 
 ** If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel **
 
 <p align="center"><img src="https://i.imgur.com/agKkkkW.png"></p>
 <p align="center"><img src="https://i.imgur.com/XAJpsDj.png"></p>
 
-6. Select `latest version` of Termsteel or the `version you like`
+**6.** Select `latest version` of Termsteel or the `version you like`
 
 <p align="center"><img src"https://i.imgur.com/ZKQOdsO.png"></p>
 
-7. Accept `MIT License` and `EULA Agreements`
+**7.** Accept `MIT License` and `EULA Agreements`
 
 <p align="center"><img src="https://i.imgur.com/YuG7wG9.png"></p>
 <p align="center"><img src="https://i.imgur.com/kfVV32a.png"></p>
 
-8. Finally, wait until everything is settled 
+**8.** Finally, wait until everything is settled 
 
 
 <p align="center"><img src="https://i.imgur.com/EhL2eYm.png"></p>
