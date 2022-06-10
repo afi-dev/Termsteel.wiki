@@ -17,7 +17,7 @@
 
 **⚠️ Important Note** : Termsteel does not work natively on windows but can still be installed on Windows using WSL
 
-** Requirements **
+**Requirements**
 
 - Make sure you have a machine that supports `virtualisation`
 
