@@ -79,11 +79,12 @@ curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh 
 
 ![Success Install](https://i.imgur.com/eXkvz1J.png)
 
-* All Done ! Termsteel and installed on your machine and you can now fully enjoy it 
-* To see the various possible functions of Termsteel go to [Termsteel Usage](github)
+### All Done 🥳 ! Termsteel and installed on your machine and you can now fully enjoy it 
+* To see the various possible functions of Termsteel go to [**Termsteel Usage**](github)
 
-### On the other hand, if you have this : 
+### On the other hand, if you get this : 
 
 ![Install Failed](https://i.imgur.com/bmAguJV.png)
 
-* If you get this error it means that something went wrong with the installation, don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+### It's frustrating 😥 but if you get this error it means that something went wrong with the installation. 
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
