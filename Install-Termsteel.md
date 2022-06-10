@@ -63,7 +63,7 @@ curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh 
 
 **6.** Select `latest version` of Termsteel or the `version you like`
 
-<p align="center"><img src"https://i.imgur.com/ZKQOdsO.png"></p>
+<p align="center"><img src="https://i.imgur.com/ZKQOdsO.png"></p>
 
 **7.** Accept `MIT License` and `EULA Agreements`
 
