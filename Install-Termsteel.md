@@ -7,7 +7,7 @@
 
 - You will need python `3.0` or `higher`
 
-### List of available installations
+## List of available installations
 
 * [**Windows**](#user-content-windows-wsl2)
 
