@@ -85,7 +85,7 @@ All Done 🥳 ! Termsteel and installed on your machine and you can now fully en
 
 * To see the various possible functions of Termsteel go to [**Termsteel Usage**](github)
 
-**On the other hand, if you get this : **
+**On the other hand, if you get this :**
 
 <p align="center"><img src="https://i.imgur.com/bmAguJV.png"></p>
 
