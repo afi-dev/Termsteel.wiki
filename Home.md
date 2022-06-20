@@ -6,6 +6,4 @@
 
 <h3>Pages</h3>
 
-* [a](a)
-* [a](a)
-* [a](a)
+### [Install Termsteel](https://github.com/afi-dev/Termsteel/wiki/Install-Termsteel)
