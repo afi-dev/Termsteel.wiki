@@ -9,15 +9,77 @@
 
 ## List of available installations
 
+* [**Linux**](#user-content-linux)
 * [**Windows**](#user-content-windows-wsl2)
 
 ---
+
+### Linux
+
+| **1. Requirements**
+
+- Make sure you have installed `curl`
+
+| **2. List of instructions for installing termsteel**
+
+**1.** Run Termsteel Installer using :
+
+```
+curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh | sudo bash
+```
+
+**You should have :**
+
+<p align="center"><img src="https://i.imgur.com/5glZuLQ.png"></p>
+
+**5.** Click on `Install Termsteel` 
+
+**If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel**
+
+<p align="center"><img src="https://i.imgur.com/QfLoqGm.png"></p>
+<p align="center"><img src="https://i.imgur.com/zhj5vG7.png"></p>
+
+**6.** Select `latest version` of Termsteel or the `version you like`
+
+<p align="center"><img src="https://i.imgur.com/FnP42yX.png"></p>
+
+**7.** Accept `MIT License` and `EULA Agreements`
+
+<p align="center"><img src="https://i.imgur.com/1Lb129r.png"></p>
+<p align="center"><img src="https://i.imgur.com/WckSF7i.png"></p>
+
+**8.** Finally, wait until everything is settled 
+
+
+<p align="center"><img src="https://i.imgur.com/434jkOM.png"></p>
+
+**If you get this :**
+
+<p align="center"><img src="https://i.imgur.com/JT3LNnu.png"></p>
+
+```
+All Done 🥳 ! Termsteel and installed on your machine and you can now fully enjoy it
+```
+
+* To see the various possible functions of Termsteel go to [**Termsteel Usage**](github)
+
+**On the other hand, if you get this :**
+
+<p align="center"><img src="https://i.imgur.com/6uPt6t7.png"></p>
+
+```
+It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
+``` 
+
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+
+----
 
 ### Windows (WSL2)
 
 **⚠️ Important Note** : Termsteel does not work natively on windows but can still be installed on Windows using WSL
 
-**1. Requirements**
+| **1. Requirements**
 
 - Make sure you have a machine that supports `virtualisation`
 
@@ -25,7 +87,7 @@
 
 - Make sure you have `Windows 10` versions `2004` and `later` (build 19041 and later) or `Windows 11`
 
-**2. List of instructions for installing termsteel**
+| **2. List of instructions for installing termsteel**
 
 **1.** Install a `subsystem` of your choice like `debian` or `ubuntu` to install Termsteel in the `Microsoft Store` and install it on your Windows
 
