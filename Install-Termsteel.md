@@ -11,6 +11,7 @@
 
 * [**Linux**](#user-content-linux)
 * [**Windows**](#user-content-windows-wsl2)
+* [**MacOSX**](#user-content-MacOSX)
 
 ---
 
@@ -32,23 +33,23 @@ curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh 
 
 <p align="center"><img src="https://i.imgur.com/5glZuLQ.png"></p>
 
-**5.** Click on `Install Termsteel` 
+**2.** Click on `Install Termsteel` 
 
 **If you get popups that ask you to install certain things needed for installation, just `accept` and it will install the necessary dependencies for the installation of termsteel**
 
 <p align="center"><img src="https://i.imgur.com/QfLoqGm.png"></p>
 <p align="center"><img src="https://i.imgur.com/zhj5vG7.png"></p>
 
-**6.** Select `latest version` of Termsteel or the `version you like`
+**3.** Select `latest version` of Termsteel or the `version you like`
 
 <p align="center"><img src="https://i.imgur.com/FnP42yX.png"></p>
 
-**7.** Accept `MIT License` and `EULA Agreements`
+**4.** Accept `MIT License` and `EULA Agreements`
 
 <p align="center"><img src="https://i.imgur.com/1Lb129r.png"></p>
 <p align="center"><img src="https://i.imgur.com/WckSF7i.png"></p>
 
-**8.** Finally, wait until everything is settled 
+**5.** Finally, wait until everything is settled 
 
 
 <p align="center"><img src="https://i.imgur.com/434jkOM.png"></p>
@@ -156,3 +157,65 @@ It's frustrating 😥 but if you get this error it means that something went wro
 ``` 
 
 * Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+
+----
+
+### MacOSX
+
+| **1. Requirements**
+
+- Make sure you have installed `brew`
+
+| **2. List of instructions for installing termsteel**
+
+**1.** Run Termsteel Installer using :
+
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/mac_installer.sh)"
+```
+
+**You should have :**
+
+<p align="center"><img src="https://i.imgur.com/DEpo5x3.png"></p>
+
+**2.** Click on `Install Termsteel` 
+
+**3.** Accept `MIT License` and `EULA Agreements`
+
+<p align="center"><img src="https://i.imgur.com/gMODATV.png"></p>
+<p align="center"><img src="https://i.imgur.com/DXKW22s.png"></p>
+
+**4.** You will get a popup that tells you to pay attention to your terminal when it requires administrator permission, just press `Ok` and the installation will begin
+
+<p align="center"><img src="https://i.imgur.com/cgjgz9J.png"></p>
+
+**5.** Finally, wait while standing in front of your terminal until everything is settled 
+
+In my case I did need to give the administrator permission by entering my password, this won't necessarily happen to you but just pay attention to it so you don't wait forever ^^, after that the installation will continue normally.
+
+<p align="center"><img src="https://i.imgur.com/TfTAsD1.png"></p>
+<p align="center"><img src="https://i.imgur.com/gc4NWbO.png"></p>
+
+**If you get this :**
+
+<p align="center"><img src="https://i.imgur.com/VMnu01t.png"></p>
+
+```
+All Done 🥳 ! Termsteel and installed on your machine and you can now fully enjoy it
+```
+
+* To see the various possible functions of Termsteel go to [**Termsteel Usage**](github)
+
+**On the other hand, if you get this :**
+
+<p align="center"><img src="https://i.imgur.com/0wuMm1x.png"></p>
+
+```
+It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
+``` 
+
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+
+----
+
+
