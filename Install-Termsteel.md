@@ -11,7 +11,7 @@
 
 * [**Linux**](#user-content-linux)
 * [**Windows**](#user-content-windows-wsl2)
-* [**MacOSX**](#user-content-MacOSX)
+* [**MacOSX**](#user-content-macosx)
 
 ---
 
