@@ -77,4 +77,8 @@ if __name__ == '__main__':
     sys.exit(load_entry_point('termsteel==0.0.1.post0', 'console_scripts', 'termsteel')())
 ```
 
+After that install again all the dependencies of termsteel with this command:
+```
+wget -q https://raw.githubusercontent.com/afi-dev/Termsteel/main/requirements.txt && sudo pip install -r requirements.txt && rm requirements.txt
+```
 Now retry termsteel command, its normaly work now
