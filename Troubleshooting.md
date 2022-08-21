@@ -2,7 +2,7 @@ It is possible that you encounter an error during the installation of Termsteel,
 
 Some of the factors that are responsible for this are often repeated and here are the different cases where you might have an installation error:
 
-## If you install termsteel with pip on linux
+## 1. If you install termsteel with pip on linux
 
 it is possible that when you launch termsteel you receive the following error
 
@@ -19,12 +19,14 @@ Traceback (most recent call last):
 importlib.metadata.PackageNotFoundError: termsteel
 ```
 
-### Let's fix it :
+### What is the reason for this? :
 
 Know that Termsteel is effectively installed when you receive this error on your machine because you can launch it from your site-packages which corresponds to the set of your python libraries. The problem I know is that pip doesn't create correctly the command file that links the termsteel library to the command, which is particularly annoying because it doesn't come especially from me but from pip which does its job badly... To solve this problem I invite you to do like me below or to install it via my dedicated installation script.
 
 First of all, start to locate where the command is by using this command:
 ``whereis termsteel```
+
+### Let's fix it :
 
 In my case it is `/usr/local/bin/termsteel` for all my users on my linux machine
 
@@ -32,7 +34,8 @@ Ok let's delete it with this command:
 ```
 sudo rm /usr/local/bin/termsteel
 ```
-Will rewrite this file but this time with the right line :
+Will rewrite this file but this time with the right line...
+
 Edit the file directly as sudo with nano :
 ```
 sudo nano /usr/local/bin/termsteel
