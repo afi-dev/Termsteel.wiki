@@ -1,0 +1,77 @@
+It is possible that you encounter an error during the installation of Termsteel, this can be due to some multiple factors.
+
+Some of the factors that are responsible for this are often repeated and here are the different cases where you might have an installation error:
+
+## If you install termsteel with pip on linux
+
+it is possible that when you launch termsteel you receive the following error
+
+```python
+Traceback (most recent call last):
+  File "/usr/local/bin/termsteel", line 33, in <module>
+    sys.exit(load_entry_point('termsteel==0.0.1.post0', 'console_scripts', 'termsteel')())
+  File "/usr/local/bin/termsteel", line 22, in importlib_load_entry_point
+    for entry_point in distribution(dist_name).entry_points
+  File "/usr/lib/python3.9/importlib/metadata.py", line 524, in distribution
+    return Distribution.from_name(distribution_name)
+  File "/usr/lib/python3.9/importlib/metadata.py", line 187, in from_name
+    raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: termsteel
+```
+
+### Let's fix it :
+
+Know that Termsteel is effectively installed when you receive this error on your machine because you can launch it from your site-packages which corresponds to the set of your python libraries. The problem I know is that pip doesn't create correctly the command file that links the termsteel library to the command, which is particularly annoying because it doesn't come especially from me but from pip which does its job badly... To solve this problem I invite you to do like me below or to install it via my dedicated installation script.
+
+First of all, start to locate where the command is by using this command:
+``whereis termsteel```
+
+In my case it is `/usr/local/bin/termsteel` for all my users on my linux machine
+
+Ok let's delete it with this command: 
+```
+sudo rm /usr/local/bin/termsteel
+```
+Will rewrite this file but this time with the right line :
+Edit the file directly as sudo with nano :
+```
+sudo nano /usr/local/bin/termsteel
+```
+and paste theses lines on your file :
+```python
+#!/usr/bin/python3
+# EASY-INSTALL-ENTRY-SCRIPT: 'termsteel==0.0.1.post0','console_scripts','termsteel'
+import re
+import sys
+
+# for compatibility with easy_install; see #2198
+__requires__ = 'termsteel==0.0.1.post0'
+
+try:
+    from importlib.metadata import distribution
+except ImportError:
+    try:
+        from importlib_metadata import distribution
+    except ImportError:
+        from pkg_resources import load_entry_point
+
+
+def importlib_load_entry_point(spec, group, name):
+    dist_name, _, _ = spec.partition('==')
+    matches = (
+        entry_point
+        for entry_point in distribution(dist_name).entry_points
+        if entry_point.group == group and entry_point.name == name
+    )
+    return next(matches).load()
+
+
+globals().setdefault('load_entry_point', importlib_load_entry_point)
+
+
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw?|\.exe)?$', '', sys.argv[0])
+    sys.exit(load_entry_point('termsteel==0.0.1.post0', 'console_scripts', 'termsteel')())
+```
+
+Now retry termsteel command, its normaly work now
