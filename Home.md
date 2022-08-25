@@ -7,3 +7,5 @@
 <h3>Pages</h3>
 
 ### [Install Termsteel](https://github.com/afi-dev/Termsteel/wiki/Install-Termsteel)
+
+### [Troubleshooting](https://github.com/afi-dev/Termsteel/wiki/Troubleshooting)
