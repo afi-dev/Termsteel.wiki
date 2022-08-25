@@ -118,3 +118,79 @@ If it really doesn't work use my dedicated installation script using this comman
 ```
 curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh | sudo bash
 ```
+
+## 3. If you install Termsteel with script installer on linux
+
+It is possible that if you are here you have received this frustrating error : 
+
+![Faild Install ](https://i.imgur.com/9J8QNjI.png)
+
+### What is the reason for this? :
+This error simply means that Termsteel is not officially installed on your machine, more precisely it indicates that the Termsteel command does not exist, which shows that something went wrong during installation
+
+Indeed I would have integrated a precise error system, but there are so many possible factors that it's almost impossible to do something 100% reliable
+
+So you can try the following solutions, I tried myself to reproduce several cases and indeed I could determine some things that cause these errors, here they are
+
+### Solutions:
+
+- **1. The error occurs when python is not installed correctly**
+
+To do this, check that python3 is installed, not version 2.x but version 3.x, check that python3 is installed by typing this command:
+```
+python3 -v
+```
+If it python3 is not installed install it.
+
+- **2. The error occurs (often) when pip is not installed correctly**
+
+Pip is needed for installation. sometimes pip is not installed correctly when installing python3, if this happens install manualy like this:
+
+```
+sudo apt install python3-pip
+```
+
+and check if is installed with:
+
+```
+pip -v
+```
+
+If this does not work, install the pip installer and run it like this
+
+```
+wget https://bootstrap.pypa.io/get-pip.py
+```
+```
+python3 get-pip.py
+```
+
+If you get an error like this: 
+```python
+...
+ModuleNotFoundError: No module named 'distutils.cmd'
+```
+correct it using this [guide](https://stackoverflow.com/questions/69919970/no-module-named-distutils-but-distutils-installed)
+
+and check if is installed with:
+
+```
+pip -v
+```
+
+Once done, try again the installation  and everything should work fine*
+
+- **3. Check the writing rights**
+
+It happens sometimes without any reason that Termsteel is installed but that Python doesn't have the permission to write in the modules directory so give the writing rights using this command :
+
+```
+sudo chown -R $USER /usr/local/lib/[Your python path version (ex:python38)]/dist-packages/
+```
+
+Once done, try again the installation and everything should work fine*
+
+### If it really doesn't work
+
+Create an issue on Gthub and I'll come help you as much as I can... 
+Inside, Please explain the problem in detail and how you installed Termsteel so that i can find the problem.
