@@ -2,7 +2,38 @@ It is possible that you encounter an error during the installation of Termsteel,
 
 Some of the factors that are responsible for this are often repeated and here are the different cases where you might have an installation error:
 
-## 1. If you install termsteel with pip on linux
+## 1. If you install Termsteel directly on Windows without WSL and no environment
+
+It is very likely that when you throw Termsteel you will get this error : 
+```python
+Traceback (most recent call last):
+  File "C:\users\[You]\appdata\local\programs\python\python38-32\lib\runpy.py", line 192, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "C:\users\[You]\appdata\local\programs\python\python38-32\lib\runpy.py", line 85, in _run_code
+    exec(code, run_globals)
+  File "C:\Users\[You]\AppData\Local\Programs\Python\Python38-32\Scripts\termsteel.exe\__main__.py", line 4, in <module>
+  File "C:\users\[You]\appdata\local\programs\python\python38-32\lib\site-packages\termsteel\app.py", line 9, in <module>
+    import pty
+  File "C:\users\[You]\appdata\local\programs\python\python38-32\lib\pty.py", line 11, in <module>
+    import tty
+  File "C:\users\[You]\appdata\local\programs\python\python38-32\lib\tty.py", line 5, in <module>
+    from termios import *
+ModuleNotFoundError: No module named 'termios'
+```
+
+### What is the reason for this? :
+This error simply indicates that the termios module is missing to run Termsteel, this module is very important in the operation of Termsteel, it is him who provides the Pty (Pseudo-terminal utilities) which allows Termsteel through Python to interact with the terminal of your machine, which allows to retrieve the output of the terminal as well as to write an input. 
+
+Indeed I specified it in the installation page but there is currently no native version of Termsteel for Windows which means that you can't install Termsteel natively, however nothing is lost, you can always install it using a linux subsystem on your Windows via WSL
+
+Note: A future update of Termsteel will include native Windows and Docker support for Termsteel, stay tuned.
+
+### Try it with WSL :
+I made a page explaining how to install Termsteel via Windows from WSL I invite you to see it:  
+
+[🔗 Install Termsteel with WSL](https://github.com/afi-dev/Termsteel/wiki/Install-Termsteel#user-content-windows-wsl2)
+
+## 2. If you install Termsteel with pip on linux
 
 it is possible that when you launch termsteel you receive the following error
 
@@ -82,3 +113,8 @@ After that install again all the dependencies of termsteel with this command:
 wget -q https://raw.githubusercontent.com/afi-dev/Termsteel/main/requirements.txt && sudo pip install -r requirements.txt && rm requirements.txt
 ```
 Now retry termsteel command, its normaly work now
+
+If it really doesn't work use my dedicated installation script using this command:
+```
+curl -sSL https://raw.githubusercontent.com/afi-dev/Termsteel/main/installer.sh | sudo bash
+```
