@@ -94,6 +94,10 @@ It's frustrating 😥 but if you get this error it means that something went wro
 
 <p align="center"><img src="https://i.imgur.com/sGe2PTk.png"></p>
 
+And run it : 
+
+![Run debian sub-system](https://i.imgur.com/20mQ5yJ.png)
+
 **2.** Choose a `username` and a `password` and `update & upgrade your subsystem` using
 
 ```
