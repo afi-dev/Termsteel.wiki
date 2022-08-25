@@ -2,7 +2,7 @@ It is possible that you encounter an error during the installation of Termsteel,
 
 Some of the factors that are responsible for this are often repeated and here are the different cases where you might have an installation error:
 
-## 1. If you install Termsteel directly on Windows without WSL and no environment
+## 1. If you install Termsteel directly on Windows via pip or without WSL and no environment 
 
 It is very likely that when you throw Termsteel you will get this error : 
 ```python
@@ -190,7 +190,7 @@ sudo chown -R $USER /usr/local/lib/[Your python path version (ex:python38)]/dist
 
 Once done, try again the installation and everything should work fine*
 
-# If it really doesn't work
+## 4. If it really doesn't work
 
-Create an issue on Gthub and I'll come help you as much as I can... 
+Create an issue on Github and I'll come help you as much as I can... 
 Inside, Please explain the problem in detail and how you installed Termsteel so that i can find the problem.
