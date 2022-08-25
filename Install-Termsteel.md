@@ -72,7 +72,7 @@ All Done 🥳 ! Termsteel and installed on your machine and you can now fully en
 It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
 ``` 
 
-* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](https://github.com/afi-dev/Termsteel/wiki/Troubleshooting) which might help you 
 
 ----
 
@@ -160,7 +160,7 @@ All Done 🥳 ! Termsteel and installed on your machine and you can now fully en
 It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
 ``` 
 
-* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](https://github.com/afi-dev/Termsteel/wiki/Troubleshooting) which might help you 
 
 ----
 
@@ -218,7 +218,7 @@ All Done 🥳 ! Termsteel and installed on your machine and you can now fully en
 It's frustrating 😥 but if you get this error it means that something went wrong with the installation.
 ``` 
 
-* Don't panic I've made a page called [**Troubleshouting Installer Error**](github) which might help you 
+* Don't panic I've made a page called [**Troubleshouting Installer Error**](https://github.com/afi-dev/Termsteel/wiki/Troubleshooting) which might help you 
 
 ----
 
