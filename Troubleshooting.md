@@ -190,7 +190,7 @@ sudo chown -R $USER /usr/local/lib/[Your python path version (ex:python38)]/dist
 
 Once done, try again the installation and everything should work fine*
 
-### If it really doesn't work
+# If it really doesn't work
 
 Create an issue on Gthub and I'll come help you as much as I can... 
 Inside, Please explain the problem in detail and how you installed Termsteel so that i can find the problem.
